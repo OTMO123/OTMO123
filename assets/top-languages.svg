@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 410" width="748" height="410" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Most used languages</title><desc id="d">TypeScript 50.1%, Python 13.3%, Dart 13.2%, Rust 8.4%, SQL 3.9%, HTML 3.1%, JavaScript 3.0%, Other 5.1%</desc>
+<rect x=".5" y=".5" width="747" height="409" rx="12" fill="#1a1b1d" stroke="#34363a"/>
+<text x="32" y="46" font-size="20" fill="#f3f1ec" font-weight="600" text-anchor="start">Most used languages</text>
+<text x="716" y="46" font-size="13" fill="#a3a19b" font-weight="400" text-anchor="end">Snapshot: Dec 23, 2026</text>
+<text x="32" y="70" font-size="14" fill="#a3a19b" font-weight="400" text-anchor="start">Share of code by size, private repositories included</text>
+<text x="32" y="113" font-size="15" fill="#f3f1ec" font-weight="500" text-anchor="start">TypeScript</text>
+<path d="M136 101h496.0q4 0 4 4v6q0 4 -4 4h-496.0z" fill="#d97757"/>
+<text x="716" y="113" font-size="15" fill="#f3f1ec" font-weight="600" text-anchor="end">50.1%</text>
+<text x="32" y="147" font-size="15" fill="#f3f1ec" font-weight="500" text-anchor="start">Python</text>
+<path d="M136 135h129.2q4 0 4 4v6q0 4 -4 4h-129.2z" fill="#d97757"/>
+<text x="716" y="147" font-size="15" fill="#f3f1ec" font-weight="600" text-anchor="end">13.3%</text>
+<text x="32" y="181" font-size="15" fill="#f3f1ec" font-weight="500" text-anchor="start">Dart</text>
+<path d="M136 169h127.8q4 0 4 4v6q0 4 -4 4h-127.8z" fill="#d97757"/>
+<text x="716" y="181" font-size="15" fill="#f3f1ec" font-weight="600" text-anchor="end">13.2%</text>
+<text x="32" y="215" font-size="15" fill="#f3f1ec" font-weight="500" text-anchor="start">Rust</text>
+<path d="M136 203h79.8q4 0 4 4v6q0 4 -4 4h-79.8z" fill="#d97757"/>
+<text x="716" y="215" font-size="15" fill="#f3f1ec" font-weight="600" text-anchor="end">8.4%</text>
+<text x="32" y="249" font-size="15" fill="#f3f1ec" font-weight="500" text-anchor="start">SQL</text>
+<path d="M136 237h34.6q4 0 4 4v6q0 4 -4 4h-34.6z" fill="#d97757"/>
+<text x="716" y="249" font-size="15" fill="#f3f1ec" font-weight="600" text-anchor="end">3.9%</text>
+<text x="32" y="283" font-size="15" fill="#f3f1ec" font-weight="500" text-anchor="start">HTML</text>
+<path d="M136 271h26.6q4 0 4 4v6q0 4 -4 4h-26.6z" fill="#d97757"/>
+<text x="716" y="283" font-size="15" fill="#f3f1ec" font-weight="600" text-anchor="end">3.1%</text>
+<text x="32" y="317" font-size="15" fill="#f3f1ec" font-weight="500" text-anchor="start">JavaScript</text>
+<path d="M136 305h26.0q4 0 4 4v6q0 4 -4 4h-26.0z" fill="#d97757"/>
+<text x="716" y="317" font-size="15" fill="#f3f1ec" font-weight="600" text-anchor="end">3.0%</text>
+<text x="32" y="351" font-size="15" fill="#a3a19b" font-weight="500" text-anchor="start">Other</text>
+<path d="M136 339h46.6q4 0 4 4v6q0 4 -4 4h-46.6z" fill="#a3a19b"/>
+<text x="716" y="351" font-size="15" fill="#a3a19b" font-weight="600" text-anchor="end">5.1%</text>
+<text x="716" y="388" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="end">Excludes forks, third-party code and build output</text>
+</svg>

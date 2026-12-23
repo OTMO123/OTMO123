@@ -41,9 +41,9 @@ Full-Stack Software Architect<br>I architect and deliver end-to-end systems that
 <img src="assets/claude-code-stats.png" alt="Claude Code usage, all time: 180.2b total tokens, 14.2k sessions, 281 of 369 days active, longest streak 20 days, favorite model Opus 5" width="748">
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=OTMO123&theme=merko&hide_border=false&include_all_commits=true&count_private=true)<br/>
+<img src="assets/github-activity.svg" width="748" alt="GitHub activity as of Dec 23, 2026: 10,833 commits, 1,295 pull requests, 1,347 issues, 230 active days in the last year, across 42 repositories"><br/>
+<img src="assets/top-languages.svg" width="748" alt="Most used languages: TypeScript 50.1%, Python 13.3%, Dart 13.2%, Rust 8.4%, SQL 3.9%, HTML 3.1%, JavaScript 3.0%"><br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=OTMO123&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=OTMO123&theme=merko&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)

@@ -3,7 +3,7 @@ Full-Stack Software Architect<br>I architect and deliver end-to-end systems that
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](in/dmitrii-mukomel-4443bb302) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:fliopppi@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dmitrii-mukomel-4443bb302) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:fliopppi@gmail.com) 
 
 # 💻 Tech Stack:
 
@@ -43,7 +43,6 @@ Full-Stack Software Architect<br>I architect and deliver end-to-end systems that
 # 📊 GitHub Stats:
 <img src="assets/github-activity.svg" width="748" alt="GitHub activity as of Dec 23, 2026: 10,833 commits, 1,295 pull requests, 1,347 issues, 230 active days in the last year, across 42 repositories"><br/>
 <img src="assets/top-languages.svg" width="748" alt="Most used languages: TypeScript 50.1%, Python 13.3%, Dart 13.2%, Rust 8.4%, SQL 3.9%, HTML 3.1%, JavaScript 3.0%"><br/>
-![](https://nirzak-streak-stats.vercel.app/?user=OTMO123&theme=merko&hide_border=false)<br/>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)

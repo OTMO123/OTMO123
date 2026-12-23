@@ -37,6 +37,9 @@ Full-Stack Software Architect<br>I architect and deliver end-to-end systems that
 ### 🎮 Other
 ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=for-the-badge&logo=opensea&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
 
+# 🤖 Claude Code Stats:
+<img src="assets/claude-code-stats.png" alt="Claude Code usage, all time: 180.2b total tokens, 14.2k sessions, 281 of 369 days active, longest streak 20 days, favorite model Opus 5" width="748">
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=OTMO123&theme=merko&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=OTMO123&theme=merko&hide_border=false)<br/>

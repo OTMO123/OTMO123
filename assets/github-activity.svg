@@ -1,52 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 464" width="748" height="464" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="t">GitHub activity</title><desc id="d">10,833 commits, 1,295 pull requests, 1,347 issues, 230 active days in the last year. Commits per month in 2026: Jan 308, Feb 159, Mar 432, Apr 320, May 453, Jun 253, Jul 210, Aug 406, Sep 921, Oct 65, Nov 1862, Dec 3363</desc>
-<rect x=".5" y=".5" width="747" height="463" rx="12" fill="#1a1b1d" stroke="#34363a"/>
-<text x="32" y="46" font-size="20" fill="#f3f1ec" font-weight="600" text-anchor="start">GitHub activity</text>
-<text x="716" y="46" font-size="13" fill="#a3a19b" font-weight="400" text-anchor="end">Snapshot: Dec 23, 2026</text>
-<text x="32" y="70" font-size="14" fill="#a3a19b" font-weight="400" text-anchor="start">42 repositories, 31 of them private</text>
-<text x="32" y="126" font-size="34" fill="#d97757" font-weight="600" text-anchor="start">10,833</text>
-<text x="32" y="150" font-size="14" fill="#a3a19b" font-weight="400" text-anchor="start">commits</text>
-<text x="212" y="126" font-size="34" fill="#f3f1ec" font-weight="600" text-anchor="start">1,295</text>
-<text x="212" y="150" font-size="14" fill="#a3a19b" font-weight="400" text-anchor="start">pull requests</text>
-<text x="392" y="126" font-size="34" fill="#f3f1ec" font-weight="600" text-anchor="start">1,347</text>
-<text x="392" y="150" font-size="14" fill="#a3a19b" font-weight="400" text-anchor="start">issues opened</text>
-<text x="572" y="126" font-size="34" fill="#f3f1ec" font-weight="600" text-anchor="start">230</text>
-<text x="572" y="150" font-size="14" fill="#a3a19b" font-weight="400" text-anchor="start">active days, last year</text>
-<text x="32" y="204" font-size="14" fill="#f3f1ec" font-weight="600" text-anchor="start">Commits per month, 2026</text>
-<line x1="72" x2="716" y1="392.0" y2="392.0" stroke="#34363a"/>
-<text x="64" y="396.0" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="end">0</text>
-<line x1="72" x2="716" y1="349.1" y2="349.1" stroke="#2a2c2f"/>
-<text x="64" y="353.1" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="end">1,000</text>
-<line x1="72" x2="716" y1="306.3" y2="306.3" stroke="#2a2c2f"/>
-<text x="64" y="310.3" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="end">2,000</text>
-<line x1="72" x2="716" y1="263.4" y2="263.4" stroke="#2a2c2f"/>
-<text x="64" y="267.4" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="end">3,000</text>
-<path d="M88 392V382.8q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="106.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Jan</text>
-<path d="M141 392V389.2q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="159.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Feb</text>
-<path d="M194 392V377.5q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="212.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Mar</text>
-<path d="M247 392V382.3q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="265.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Apr</text>
-<path d="M300 392V376.6q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="318.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">May</text>
-<path d="M353 392V385.2q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="371.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Jun</text>
-<path d="M406 392V387.0q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="424.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Jul</text>
-<path d="M459 392V378.6q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="477.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Aug</text>
-<path d="M512 392V356.5q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="530.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Sep</text>
-<text x="530.0" y="344.5" font-size="13" fill="#f3f1ec" font-weight="600" text-anchor="middle">921</text>
-<path d="M565 392V392.0q0 -2.8 2.8 -2.8h30.4q2.8 0 2.8 2.8V392z" fill="#d97757"/>
-<text x="583.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Oct</text>
-<path d="M618 392V316.2q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="636.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Nov</text>
-<text x="636.0" y="304.2" font-size="13" fill="#f3f1ec" font-weight="600" text-anchor="middle">1,862</text>
-<path d="M671 392V251.9q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#d97757"/>
-<text x="689.0" y="414" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="middle">Dec</text>
-<text x="689.0" y="239.9" font-size="13" fill="#f3f1ec" font-weight="600" text-anchor="middle">3,363</text>
-<text x="716" y="440" font-size="12" fill="#a3a19b" font-weight="400" text-anchor="end">Own commits on default branches; December through the 23rd</text>
+<rect x=".5" y=".5" width="747" height="463" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="32" y="46" font-size="20" fill="#f0f6fc" font-weight="600" text-anchor="start">GitHub activity</text>
+<text x="716" y="46" font-size="13" fill="#9198a1" font-weight="400" text-anchor="end">Snapshot: Dec 23, 2026</text>
+<text x="32" y="70" font-size="14" fill="#9198a1" font-weight="400" text-anchor="start">42 repositories, 31 of them private</text>
+<text x="32" y="126" font-size="34" fill="#f0f6fc" font-weight="600" text-anchor="start">10,833</text>
+<svg x="32" y="137" width="16" height="16" viewBox="0 0 24 24" fill="#3fb950"><path d="M16.944 11h4.306a.75.75 0 0 1 0 1.5h-4.306a5.001 5.001 0 0 1-9.888 0H2.75a.75.75 0 0 1 0-1.5h4.306a5.001 5.001 0 0 1 9.888 0Zm-1.444.75a3.5 3.5 0 1 0-7 0 3.5 3.5 0 0 0 7 0Z"/></svg>
+<text x="54" y="150" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start">commits</text>
+<text x="208" y="126" font-size="34" fill="#f0f6fc" font-weight="600" text-anchor="start">1,295</text>
+<svg x="208" y="137" width="16" height="16" viewBox="0 0 24 24" fill="#ab7df8"><path d="M16 19.25a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0Zm-14.5 0a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0Zm0-14.5a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0ZM4.75 3a1.75 1.75 0 1 0 .001 3.501A1.75 1.75 0 0 0 4.75 3Zm0 14.5a1.75 1.75 0 1 0 .001 3.501A1.75 1.75 0 0 0 4.75 17.5Zm14.5 0a1.75 1.75 0 1 0 .001 3.501 1.75 1.75 0 0 0-.001-3.501Z"/><path d="M13.405 1.72a.75.75 0 0 1 0 1.06L12.185 4h4.065A3.75 3.75 0 0 1 20 7.75v8.75a.75.75 0 0 1-1.5 0V7.75a2.25 2.25 0 0 0-2.25-2.25h-4.064l1.22 1.22a.75.75 0 0 1-1.061 1.06l-2.5-2.5a.75.75 0 0 1 0-1.06l2.5-2.5a.75.75 0 0 1 1.06 0ZM4.75 7.25A.75.75 0 0 1 5.5 8v8A.75.75 0 0 1 4 16V8a.75.75 0 0 1 .75-.75Z"/></svg>
+<text x="230" y="150" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start">pull requests</text>
+<text x="384" y="126" font-size="34" fill="#f0f6fc" font-weight="600" text-anchor="start">1,347</text>
+<svg x="384" y="137" width="16" height="16" viewBox="0 0 24 24" fill="#4493f8"><path d="M12 1c6.075 0 11 4.925 11 11s-4.925 11-11 11S1 18.075 1 12 5.925 1 12 1ZM2.5 12a9.5 9.5 0 0 0 9.5 9.5 9.5 9.5 0 0 0 9.5-9.5A9.5 9.5 0 0 0 12 2.5 9.5 9.5 0 0 0 2.5 12Zm9.5 2a2 2 0 1 1-.001-3.999A2 2 0 0 1 12 14Z"/></svg>
+<text x="406" y="150" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start">issues opened</text>
+<text x="560" y="126" font-size="34" fill="#f0f6fc" font-weight="600" text-anchor="start">230</text>
+<svg x="560" y="137" width="16" height="16" viewBox="0 0 24 24" fill="#d29922"><path d="M6.75 0a.75.75 0 0 1 .75.75V3h9V.75a.75.75 0 0 1 1.5 0V3h2.75c.966 0 1.75.784 1.75 1.75v16a1.75 1.75 0 0 1-1.75 1.75H3.25a1.75 1.75 0 0 1-1.75-1.75v-16C1.5 3.784 2.284 3 3.25 3H6V.75A.75.75 0 0 1 6.75 0ZM21 9.5H3v11.25c0 .138.112.25.25.25h17.5a.25.25 0 0 0 .25-.25Zm-17.75-5a.25.25 0 0 0-.25.25V8h18V4.75a.25.25 0 0 0-.25-.25Z"/></svg>
+<text x="582" y="150" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start">active days, last year</text>
+<text x="32" y="204" font-size="14" fill="#f0f6fc" font-weight="600" text-anchor="start">Commits per month, 2026</text>
+<line x1="72" x2="716" y1="392.0" y2="392.0" stroke="#30363d"/>
+<text x="64" y="396.0" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">0</text>
+<line x1="72" x2="716" y1="349.1" y2="349.1" stroke="#21262d"/>
+<text x="64" y="353.1" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">1,000</text>
+<line x1="72" x2="716" y1="306.3" y2="306.3" stroke="#21262d"/>
+<text x="64" y="310.3" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">2,000</text>
+<line x1="72" x2="716" y1="263.4" y2="263.4" stroke="#21262d"/>
+<text x="64" y="267.4" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">3,000</text>
+<path d="M88 392V382.8q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="106.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Jan</text>
+<path d="M141 392V389.2q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="159.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Feb</text>
+<path d="M194 392V377.5q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="212.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Mar</text>
+<path d="M247 392V382.3q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="265.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Apr</text>
+<path d="M300 392V376.6q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="318.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">May</text>
+<path d="M353 392V385.2q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="371.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Jun</text>
+<path d="M406 392V387.0q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="424.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Jul</text>
+<path d="M459 392V378.6q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="477.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Aug</text>
+<path d="M512 392V356.5q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="530.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Sep</text>
+<text x="530.0" y="344.5" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">921</text>
+<path d="M565 392V392.0q0 -2.8 2.8 -2.8h30.4q2.8 0 2.8 2.8V392z" fill="#2ea043"/>
+<text x="583.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Oct</text>
+<path d="M618 392V316.2q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="636.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Nov</text>
+<text x="636.0" y="304.2" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">1,862</text>
+<path d="M671 392V251.9q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V392z" fill="#2ea043"/>
+<text x="689.0" y="414" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Dec</text>
+<text x="689.0" y="239.9" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">3,363</text>
+<text x="716" y="440" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">Own commits on default branches; December through the 23rd</text>
 </svg>

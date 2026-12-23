@@ -42,7 +42,7 @@ Full-Stack Software Architect<br>I architect and deliver end-to-end systems that
 
 # 📊 GitHub Stats:
 <img src="assets/github-activity.svg" width="748" alt="GitHub activity as of Dec 23, 2026: 10,833 commits, 1,295 pull requests, 1,347 issues, 230 active days in the last year, across 42 repositories"><br/>
-<img src="assets/top-languages.svg" width="748" alt="Most used languages: TypeScript 50.1%, Python 13.3%, Dart 13.2%, Rust 8.4%, SQL 3.9%, HTML 3.1%, JavaScript 3.0%"><br/>
+<img src="assets/top-languages.svg" width="748" alt="Most used languages by lines of code: TypeScript 50.4%, Dart 15.6%, Python 11.5%, Rust 8.3%, SQL 3.8%, JavaScript 2.9%, HTML 2.1%"><br/>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)

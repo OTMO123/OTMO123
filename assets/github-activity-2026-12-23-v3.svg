@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 552" width="748" height="552" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">GitHub activity</title><desc id="d">10,833 commits, 1,295 pull requests, 1,347 issues, 230 active days in the last year. Commits that change code, per month in 2026: Jan 242 (mostly TypeScript, 57% of code), Feb 131 (mostly TypeScript, 59% of code), Mar 379 (mostly TypeScript, 77% of code), Apr 235 (mostly TypeScript, 76% of code), May 402 (mostly TypeScript, 83% of code), Jun 204 (mostly TypeScript, 45% of code), Jul 134 (mostly TypeScript, 87% of code), Aug 285 (mostly TypeScript, 63% of code), Sep 622 (mostly TypeScript, 70% of code), Oct 42 (mostly TypeScript, 74% of code), Nov 727 (mostly TypeScript, 60% of code), Dec 1730 (mostly Rust, 99% of code)</desc>
+<rect x=".5" y=".5" width="747" height="551" rx="12" fill="#0d1117" stroke="#30363d"/>
+<defs><clipPath id="c0"><path d="M88 478V454.5q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c1"><path d="M141 478V467.1q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c2"><path d="M194 478V439.0q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c3"><path d="M247 478V455.3q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c4"><path d="M300 478V436.4q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c5"><path d="M353 478V458.8q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c6"><path d="M406 478V466.8q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c7"><path d="M459 478V449.6q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c8"><path d="M512 478V411.4q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c9"><path d="M565 478V475.6q0 -2.4 2.4 -2.4h31.2q2.4 0 2.4 2.4V478z"/></clipPath><clipPath id="c10"><path d="M618 478V399.5q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath><clipPath id="c11"><path d="M671 478V285.6q0 -4.0 4.0 -4.0h28.0q4.0 0 4.0 4.0V478z"/></clipPath></defs>
+<text x="32" y="46" font-size="20" fill="#f0f6fc" font-weight="600" text-anchor="start">GitHub activity</text>
+<text x="716" y="46" font-size="13" fill="#9198a1" font-weight="400" text-anchor="end">Snapshot: Dec 23, 2026</text>
+<text x="32" y="70" font-size="14" fill="#9198a1" font-weight="400" text-anchor="start">42 repositories, 31 of them private</text>
+<text x="32" y="126" font-size="34" fill="#f0f6fc" font-weight="600" text-anchor="start">10,833</text>
+<svg x="32" y="137" width="16" height="16" viewBox="0 0 24 24" fill="#3fb950"><path d="M16.944 11h4.306a.75.75 0 0 1 0 1.5h-4.306a5.001 5.001 0 0 1-9.888 0H2.75a.75.75 0 0 1 0-1.5h4.306a5.001 5.001 0 0 1 9.888 0Zm-1.444.75a3.5 3.5 0 1 0-7 0 3.5 3.5 0 0 0 7 0Z"/></svg>
+<text x="54" y="150" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start">commits</text>
+<text x="208" y="126" font-size="34" fill="#f0f6fc" font-weight="600" text-anchor="start">1,295</text>
+<svg x="208" y="137" width="16" height="16" viewBox="0 0 24 24" fill="#ab7df8"><path d="M16 19.25a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0Zm-14.5 0a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0Zm0-14.5a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0ZM4.75 3a1.75 1.75 0 1 0 .001 3.501A1.75 1.75 0 0 0 4.75 3Zm0 14.5a1.75 1.75 0 1 0 .001 3.501A1.75 1.75 0 0 0 4.75 17.5Zm14.5 0a1.75 1.75 0 1 0 .001 3.501 1.75 1.75 0 0 0-.001-3.501Z"/><path d="M13.405 1.72a.75.75 0 0 1 0 1.06L12.185 4h4.065A3.75 3.75 0 0 1 20 7.75v8.75a.75.75 0 0 1-1.5 0V7.75a2.25 2.25 0 0 0-2.25-2.25h-4.064l1.22 1.22a.75.75 0 0 1-1.061 1.06l-2.5-2.5a.75.75 0 0 1 0-1.06l2.5-2.5a.75.75 0 0 1 1.06 0ZM4.75 7.25A.75.75 0 0 1 5.5 8v8A.75.75 0 0 1 4 16V8a.75.75 0 0 1 .75-.75Z"/></svg>
+<text x="230" y="150" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start">pull requests</text>
+<text x="384" y="126" font-size="34" fill="#f0f6fc" font-weight="600" text-anchor="start">1,347</text>
+<svg x="384" y="137" width="16" height="16" viewBox="0 0 24 24" fill="#4493f8"><path d="M12 1c6.075 0 11 4.925 11 11s-4.925 11-11 11S1 18.075 1 12 5.925 1 12 1ZM2.5 12a9.5 9.5 0 0 0 9.5 9.5 9.5 9.5 0 0 0 9.5-9.5A9.5 9.5 0 0 0 12 2.5 9.5 9.5 0 0 0 2.5 12Zm9.5 2a2 2 0 1 1-.001-3.999A2 2 0 0 1 12 14Z"/></svg>
+<text x="406" y="150" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start">issues opened</text>
+<text x="560" y="126" font-size="34" fill="#f0f6fc" font-weight="600" text-anchor="start">230</text>
+<svg x="560" y="137" width="16" height="16" viewBox="0 0 24 24" fill="#d29922"><path d="M6.75 0a.75.75 0 0 1 .75.75V3h9V.75a.75.75 0 0 1 1.5 0V3h2.75c.966 0 1.75.784 1.75 1.75v16a1.75 1.75 0 0 1-1.75 1.75H3.25a1.75 1.75 0 0 1-1.75-1.75v-16C1.5 3.784 2.284 3 3.25 3H6V.75A.75.75 0 0 1 6.75 0ZM21 9.5H3v11.25c0 .138.112.25.25.25h17.5a.25.25 0 0 0 .25-.25Zm-17.75-5a.25.25 0 0 0-.25.25V8h18V4.75a.25.25 0 0 0-.25-.25Z"/></svg>
+<text x="582" y="150" font-size="13" fill="#9198a1" font-weight="400" text-anchor="start">active days, last year</text>
+<text x="32" y="204" font-size="14" fill="#f0f6fc" font-weight="600" text-anchor="start">Code commits per month, 2026, by language</text>
+<rect x="32" y="219" width="10" height="10" rx="2" fill="#3178c6"/>
+<text x="47" y="228" font-size="12" fill="#9198a1" font-weight="400" text-anchor="start">TypeScript</text>
+<rect x="126" y="219" width="10" height="10" rx="2" fill="#00b4ab"/>
+<text x="141" y="228" font-size="12" fill="#9198a1" font-weight="400" text-anchor="start">Dart</text>
+<rect x="182" y="219" width="10" height="10" rx="2" fill="#f0a500"/>
+<text x="197" y="228" font-size="12" fill="#9198a1" font-weight="400" text-anchor="start">Python</text>
+<rect x="250" y="219" width="10" height="10" rx="2" fill="#dea584"/>
+<text x="265" y="228" font-size="12" fill="#9198a1" font-weight="400" text-anchor="start">Rust</text>
+<rect x="306" y="219" width="10" height="10" rx="2" fill="#336791"/>
+<text x="321" y="228" font-size="12" fill="#9198a1" font-weight="400" text-anchor="start">SQL</text>
+<rect x="360" y="219" width="10" height="10" rx="2" fill="#f7ee7f"/>
+<text x="375" y="228" font-size="12" fill="#9198a1" font-weight="400" text-anchor="start">JavaScript</text>
+<rect x="452" y="219" width="10" height="10" rx="2" fill="#e34c26"/>
+<text x="467" y="228" font-size="12" fill="#9198a1" font-weight="400" text-anchor="start">HTML</text>
+<rect x="518" y="219" width="10" height="10" rx="2" fill="#6e7681"/>
+<text x="533" y="228" font-size="12" fill="#9198a1" font-weight="400" text-anchor="start">Other</text>
+<line x1="72" x2="716" y1="478.0" y2="478.0" stroke="#30363d"/>
+<text x="64" y="482.0" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">0</text>
+<line x1="72" x2="716" y1="421.2" y2="421.2" stroke="#21262d"/>
+<text x="64" y="425.2" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">500</text>
+<line x1="72" x2="716" y1="364.5" y2="364.5" stroke="#21262d"/>
+<text x="64" y="368.5" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">1,000</text>
+<line x1="72" x2="716" y1="307.7" y2="307.7" stroke="#21262d"/>
+<text x="64" y="311.7" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">1,500</text>
+<g clip-path="url(#c0)"><rect x="88" y="462.38" width="36" height="15.62" fill="#3178c6"/><rect x="88" y="452.93" width="36" height="9.45" fill="#00b4ab"/><rect x="88" y="451.72" width="36" height="1.21" fill="#336791"/><rect x="88" y="450.94" width="36" height="0.78" fill="#f7ee7f"/><rect x="88" y="450.56" width="36" height="0.38" fill="#6e7681"/></g>
+<text x="106.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Jan</text>
+<g clip-path="url(#c1)"><rect x="141" y="469.16" width="36" height="8.84" fill="#3178c6"/><rect x="141" y="464.92" width="36" height="4.24" fill="#00b4ab"/><rect x="141" y="463.80" width="36" height="1.12" fill="#336791"/><rect x="141" y="463.50" width="36" height="0.30" fill="#f7ee7f"/><rect x="141" y="463.20" width="36" height="0.30" fill="#6e7681"/></g>
+<text x="159.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Feb</text>
+<g clip-path="url(#c2)"><rect x="194" y="444.95" width="36" height="33.05" fill="#3178c6"/><rect x="194" y="443.21" width="36" height="1.74" fill="#00b4ab"/><rect x="194" y="440.90" width="36" height="2.31" fill="#336791"/><rect x="194" y="440.46" width="36" height="0.44" fill="#f7ee7f"/><rect x="194" y="439.91" width="36" height="0.55" fill="#e34c26"/><rect x="194" y="435.00" width="36" height="4.91" fill="#6e7681"/></g>
+<text x="212.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Mar</text>
+<g clip-path="url(#c3)"><rect x="247" y="457.80" width="36" height="20.20" fill="#3178c6"/><rect x="247" y="456.30" width="36" height="1.50" fill="#336791"/><rect x="247" y="451.56" width="36" height="4.74" fill="#6e7681"/></g>
+<text x="265.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Apr</text>
+<g clip-path="url(#c4)"><rect x="300" y="440.04" width="36" height="37.96" fill="#3178c6"/><rect x="300" y="438.40" width="36" height="1.64" fill="#336791"/><rect x="300" y="437.88" width="36" height="0.52" fill="#e34c26"/><rect x="300" y="432.47" width="36" height="5.41" fill="#6e7681"/></g>
+<text x="318.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">May</text>
+<g clip-path="url(#c5)"><rect x="353" y="467.57" width="36" height="10.43" fill="#3178c6"/><rect x="353" y="467.32" width="36" height="0.25" fill="#f0a500"/><rect x="353" y="460.28" width="36" height="7.04" fill="#dea584"/><rect x="353" y="456.97" width="36" height="3.31" fill="#f7ee7f"/><rect x="353" y="454.94" width="36" height="2.03" fill="#6e7681"/></g>
+<text x="371.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Jun</text>
+<g clip-path="url(#c6)"><rect x="406" y="464.69" width="36" height="13.31" fill="#3178c6"/><rect x="406" y="464.15" width="36" height="0.54" fill="#336791"/><rect x="406" y="463.11" width="36" height="1.04" fill="#f7ee7f"/><rect x="406" y="462.79" width="36" height="0.32" fill="#6e7681"/></g>
+<text x="424.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Jul</text>
+<g clip-path="url(#c7)"><rect x="459" y="457.52" width="36" height="20.48" fill="#3178c6"/><rect x="459" y="448.15" width="36" height="9.37" fill="#f0a500"/><rect x="459" y="447.70" width="36" height="0.45" fill="#336791"/><rect x="459" y="445.76" width="36" height="1.95" fill="#6e7681"/></g>
+<text x="477.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Aug</text>
+<g clip-path="url(#c8)"><rect x="512" y="428.27" width="36" height="49.73" fill="#3178c6"/><rect x="512" y="414.04" width="36" height="14.23" fill="#f0a500"/><rect x="512" y="413.52" width="36" height="0.52" fill="#336791"/><rect x="512" y="413.13" width="36" height="0.38" fill="#f7ee7f"/><rect x="512" y="412.80" width="36" height="0.34" fill="#e34c26"/><rect x="512" y="407.40" width="36" height="5.40" fill="#6e7681"/></g>
+<text x="530.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Sep</text>
+<text x="530.0" y="399.4" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">622</text>
+<g clip-path="url(#c9)"><rect x="565" y="474.46" width="36" height="3.54" fill="#3178c6"/><rect x="565" y="474.01" width="36" height="0.44" fill="#f0a500"/><rect x="565" y="473.40" width="36" height="0.61" fill="#336791"/></g>
+<text x="583.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Oct</text>
+<g clip-path="url(#c10)"><rect x="618" y="428.80" width="36" height="49.20" fill="#3178c6"/><rect x="618" y="427.68" width="36" height="1.12" fill="#f0a500"/><rect x="618" y="406.91" width="36" height="20.77" fill="#dea584"/><rect x="618" y="404.42" width="36" height="2.49" fill="#336791"/><rect x="618" y="399.52" width="36" height="4.89" fill="#f7ee7f"/><rect x="618" y="398.10" width="36" height="1.43" fill="#e34c26"/><rect x="618" y="395.48" width="36" height="2.62" fill="#6e7681"/></g>
+<text x="636.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Nov</text>
+<text x="636.0" y="387.5" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">727</text>
+<g clip-path="url(#c11)"><rect x="671" y="476.98" width="36" height="1.02" fill="#3178c6"/><rect x="671" y="281.74" width="36" height="195.24" fill="#dea584"/></g>
+<text x="689.0" y="500" font-size="12" fill="#9198a1" font-weight="400" text-anchor="middle">Dec</text>
+<text x="689.0" y="273.6" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">1,730</text>
+<text x="716" y="530" font-size="12" fill="#9198a1" font-weight="400" text-anchor="end">Own commits that change code, split by lines changed; December through the 23rd</text>
+</svg>

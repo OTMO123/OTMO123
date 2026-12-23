@@ -41,7 +41,7 @@ Full-Stack Software Architect<br>I architect and deliver end-to-end systems that
 <img src="assets/claude-code-stats.png" alt="Claude Code usage, all time: 180.2b total tokens, 14.2k sessions, 281 of 369 days active, longest streak 20 days, favorite model Opus 5" width="748">
 
 # 📊 GitHub Stats:
-<img src="assets/github-activity-2026-12-23-v2.svg" width="748" alt="GitHub activity as of Dec 23, 2026: 10,833 commits, 1,295 pull requests, 1,347 issues, 230 active days in the last year, across 42 repositories. Monthly commits by language: TypeScript leads January to November 2026, Rust leads December"><br/>
+<img src="assets/github-activity-2026-12-23-v3.svg" width="748" alt="GitHub activity as of Dec 23, 2026: 10,833 commits, 1,295 pull requests, 1,347 issues, 230 active days in the last year, across 42 repositories. Monthly code commits by language: TypeScript leads January to November 2026, Rust leads December"><br/>
 <img src="assets/top-languages-2026-12-23.svg" width="748" alt="Most used languages by lines of code: TypeScript 50.4%, Dart 15.6%, Python 11.5%, Rust 8.3%, SQL 3.8%, JavaScript 2.9%, HTML 2.1%"><br/>
 
 ### ✍️ Random Dev Quote
